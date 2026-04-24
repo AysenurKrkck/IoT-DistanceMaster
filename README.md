@@ -37,3 +37,12 @@ This project is a smart tracking system that measures distance using **ESP32 Dev
 3.  **Code:**
     * `Auth Token`, `SSID` ve `Password` bilgilerini koda girin ve yükleyin.
 
+<p align="center">
+  <img width="30%" alt="yesil" src="https://github.com/user-attachments/assets/effb0131-e538-4635-96c9-6a556441ff4a" />
+  <img width="30%" alt="sari" src="https://github.com/user-attachments/assets/71d74b73-6418-48d1-b0fb-1b556515db30" />
+  <img width="30%" alt="kirmizi" src="https://github.com/user-attachments/assets/990ae9db-6ba8-42cb-a417-bbd95923998f" />
+</p>
+
+
+
+
